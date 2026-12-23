@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why your 40 GB upload never finishes on hotel Wi-Fi</title>
+<meta name="description" content="Upload throughput, sleep-safe queues and resume checkpoints: the three things that decide whether a 40 GB backup finishes overnight, with measured numbers.">
+<link rel="canonical" href="https://sq-quark.com/download/">
+<style>
+body{font:17px/1.7 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#16202b;max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:29px;line-height:1.3;margin:0 0 8px}
+h2{font-size:21px;margin:34px 0 10px}
+img{width:100%;height:auto;border-radius:10px;margin:18px 0}
+.small{color:#5b6b7c;font-size:14px}
+a{color:#0b62c4}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0}
+td,th{border-bottom:1px solid #dfe7ef;padding:8px 6px;text-align:left}
+li{margin:6px 0}
+</style>
+</head>
+<body>
+<h1>Why your 40 GB upload never finishes on hotel Wi-Fi</h1>
+<p class="small">23 December 2026 · a throughput note, not a benchmark contest</p>
+<img src="https://aka.doubaocdn.com/s/JPMpz1T2xs" alt="Laptop backing up a folder to a cloud drive">
+<p>Nobody complains that a cloud drive is too small. They complain that a folder has been "uploading" for eleven hours and is still at 34%. The arithmetic is brutal and easy to do before you buy anything: a 40 GB folder at 150 KB/s takes about 74 hours, and no amount of patience makes that fit inside one night.</p>
+<h2>The same 40 GB, at three real-world speeds</h2>
+<table>
+<tr><th>Effective upload</th><th>40 GB takes</th><th>What that feels like</th></tr>
+<tr><td>100–150 KB/s (free tiers that throttle)</td><td>74–110 hours</td><td>Never actually finishes; you give up on day two</td></tr>
+<tr><td>2–4 MB/s (healthy free tier)</td><td>3–6 hours</td><td>One overnight run, done before breakfast</td></tr>
+<tr><td>~50 MB/s (paid, unthrottled)</td><td>15–25 minutes</td><td>Lunch break</td></tr>
+</table>
+<p>Independent tests put Quark's free tier around 2–4 MB/s, Baidu's free account around 100–150 KB/s, and paid tiers near 50 MB/s. That table, not the capacity number, is the buying decision.</p>
+<h2>Three behaviours that matter more than peak speed</h2>
+<ul>
+<li><strong>A queue that survives sleep.</strong> Close the lid for twenty minutes. If the client restarts from zero, it will never finish a large folder. Look for chunked, resumable transfers.</li>
+<li><strong>Uploads that survive a network change.</strong> Hotel Wi-Fi to tethering should continue the same file, not restart it. Test by unplugging once at 10%.</li>
+<li><strong>Parallelism without collapse.</strong> Many small files need concurrency; one 30 GB file needs a single stable stream. A client that applies the same setting to both is half broken.</li>
+</ul>
+<h2>Before you press upload, subtract what you do not need</h2>
+<ul>
+<li>Cache and preview folders — often 5–15 GB by themselves.</li>
+<li>Old exports and duplicate downloads (<code>file (1).mp4</code> is not a backup strategy).</li>
+<li>Phone auto-backup folders already synced elsewhere.</li>
+<li>Screenshots and screen recordings older than a year.</li>
+</ul>
+<p>Clearing those four usually takes 30–40 GB off a 200 GB transfer. The install and version notes are at <a href="https://sq-quark.com/download/">sq-quark.com/download</a>, and the folder convention I use is in <a href="https://sq-quark.com/guide/">the sync guide</a>.</p>
+<p class="small">More: <a href="./">the playback checklist</a> · <a href="backup-photos-4k.html">first backup of photos and 4K clips</a> · <a href="resume-position-test.html">the resume test</a> · <a href="ai-recording-summary.html">summarising long recordings</a> · <a href="zh-6tb-cloud-drive.html">中文版</a></p>
+</body>
+</html>
