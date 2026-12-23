@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dolby Vision and dual subtitles: what to check before you trust a player</title>
+<meta name="description" content="HDR that is actually HDR, external subtitles that stay attached, and dual-language subtitle tracks that do not turn into one unreadable line.">
+<link rel="canonical" href="https://sq-quark.com/">
+<style>
+body{font:17px/1.7 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#16202b;max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:29px;line-height:1.3;margin:0 0 8px}
+h2{font-size:21px;margin:34px 0 10px}
+img{width:100%;height:auto;border-radius:10px;margin:18px 0}
+.small{color:#5b6b7c;font-size:14px}
+a{color:#0b62c4}
+li{margin:6px 0}
+</style>
+</head>
+<body>
+<h1>Dolby Vision and dual subtitles: what to check before you trust a player</h1>
+<p class="small">23 December 2026 · the two features that are most often claimed and least often delivered</p>
+<img src="https://aka.doubaocdn.com/s/i3dCw4v81V" alt="A subtitled film on a large screen">
+<p>Two lines on a spec sheet cause most of the disappointment with cloud playback: “Dolby Vision” and “subtitle support”. Both are easy to claim, both are easy to fake badly, and both fail in ways that are obvious within five minutes of real use.</p>
+<h2>HDR: three checks, ten minutes</h2>
+<ul>
+<li><strong>Does the badge match the output?</strong> Play a known Dolby Vision file and open your TV's information panel. If it reports SDR, the player is tone-mapping somewhere and calling it support.</li>
+<li><strong>Are the dark scenes readable?</strong> The giveaway is not brightness but shadows: a bad pipeline crushes a night scene into flat grey blocks.</li>
+<li><strong>Does it survive a seek?</strong> Jump to the middle of a bright outdoor shot. A player that re-negotiates HDR badly will flash or drop to SDR for several seconds.</li>
+</ul>
+<h2>Subtitles: the four failures people actually hit</h2>
+<ul>
+<li><strong>External .srt will not attach.</strong> If the player only accepts text it has already indexed, everything you download is useless.</li>
+<li><strong>Dual-language tracks collapse.</strong> Chinese and English in one line, no position control, no size control. What you want is two switchable tracks, or a clean stacked layout with independent styling.</li>
+<li><strong>Timing drifts after a seek.</strong> Subtitles that are correct at 0:00 and four seconds late at 1:30 make a film unwatchable.</li>
+<li><strong>Subtitle settings do not follow you across devices.</strong> You set it up once on a TV; on the phone it is back to default 100% size in the middle of the frame.</li>
+</ul>
+<h2>Why speed control belongs in the same conversation</h2>
+<p>A 0.5x–5x range is what turns a subtitle problem into a solvable one: slow a dense dialogue scene to 0.75x, then go back to 1.5x for the parts you already understand. But this only works when the audio stays in sync — drift at 2x means you are reading subtitles against the wrong frame, which is worse than not having the feature.</p>
+<h2>The five-minute acceptance test</h2>
+<ol>
+<li>Open a Dolby Vision file, confirm HDR in the TV panel, seek twice.</li>
+<li>Load an external bilingual .srt, switch tracks, resize, seek again.</li>
+<li>Set 1.75x, listen for drift, then return to 1x.</li>
+<li>Pause at 20:00 on the TV, open the same file on a phone, confirm the position.</li>
+<li>Switch to mobile data and see whether the quality setting is honoured or silently lowered.</li>
+</ol>
+<p>Notes on the player side, including the speed and subtitle controls, are at <a href="https://sq-quark.com/">sq-quark.com</a>; the desktop build is at <a href="https://sq-quark.com/pc/">sq-quark.com/pc</a>; the sync and folder guide is at <a href="https://sq-quark.com/guide/">sq-quark.com/guide</a>.</p>
+<p class="small">More: <a href="./">the playback checklist</a> · <a href="resume-position-test.html">the resume test</a> · <a href="cloud-drive-vs-nas.html">cloud drive vs NAS</a> · <a href="slow-upload-hotel-wifi.html">why big uploads stall</a> · <a href="ai-recording-summary.html">summarising long recordings</a> · <a href="zh-6tb-cloud-drive.html">中文版</a></p>
+</body>
+</html>

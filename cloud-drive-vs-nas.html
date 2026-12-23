@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cloud drive or NAS for a two-person household?</title>
+<meta name="description" content="A cost-and-maintenance comparison between a 6 TB cloud drive and a home NAS, including what breaks in year two and which jobs each one is actually good at.">
+<link rel="canonical" href="https://sq-quark.com/pc/">
+<style>
+body{font:17px/1.7 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#16202b;max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:29px;line-height:1.3;margin:0 0 8px}
+h2{font-size:21px;margin:34px 0 10px}
+img{width:100%;height:auto;border-radius:10px;margin:18px 0}
+.small{color:#5b6b7c;font-size:14px}
+a{color:#0b62c4}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0}
+td,th{border-bottom:1px solid #dfe7ef;padding:8px 6px;text-align:left;vertical-align:top}
+li{margin:6px 0}
+</style>
+</head>
+<body>
+<h1>Cloud drive or NAS for a two-person household?</h1>
+<p class="small">23 December 2026 · the boring comparison, with the year-two problems included</p>
+<img src="https://aka.doubaocdn.com/s/0f75kR0uZV" alt="Data moving between a phone and a laptop">
+<p>Every NAS discussion starts with the price of drives and ends six months later with someone asking why the phone app cannot open a HEIC file. The comparison people actually need is not gigabytes per dollar; it is who fixes it when it breaks at 11pm.</p>
+<h2>What each one is genuinely good at</h2>
+<table>
+<tr><th></th><th>6 TB cloud drive</th><th>Two-bay NAS at home</th></tr>
+<tr><td>Setup</td><td>An account and a client install; minutes</td><td>Drives, RAID, shares, users, port forwarding or a tunnel; an evening</td></tr>
+<tr><td>Away from home</td><td>Works on hotel Wi-Fi and mobile data by design</td><td>Depends on your upload speed — often 10–30 Mbps, which is 1–4 MB/s</td></tr>
+<tr><td>Playback</td><td>Server-side transcode, 0.5x–5x, subtitles and Dolby Vision handled for you</td><td>Whatever the client and the box can negotiate; HDR is where it usually falls apart</td></tr>
+<tr><td>Failure mode</td><td>Account or provider problem; you wait</td><td>Disk, PSU, or the box itself; you fix it</td></tr>
+<tr><td>Year-two cost</td><td>Subscription renews</td><td>One drive replacement, plus electricity and your evenings</td></tr>
+</table>
+<h2>The three questions that decide it</h2>
+<ul>
+<li><strong>Do you need the files outside the house more than once a week?</strong> If yes, the NAS is a machine you will fight with. Home upload bandwidth is the ceiling nobody mentions.</li>
+<li><strong>Is there anyone else who has to use it without you?</strong> A shared cloud folder survives a partner clicking the wrong thing; a share with SMB credentials usually does not.</li>
+<li><strong>Do you enjoy the maintenance?</strong> Some people genuinely do, and a NAS is a fine hobby. If you do not, it becomes an unpatched box with your photos on it.</li>
+</ul>
+<h2>The setup that most two-person households end up with</h2>
+<p>Cloud as the working library, one local SSD as the fast scratch disk, and a cheap offline copy of the irreplaceable stuff once a quarter. That is not one system; it is three, and that is the point — no single failure takes the photos with it.</p>
+<p>Practical notes on folder layout and what to exclude before the first upload are at <a href="https://sq-quark.com/guide/">sq-quark.com/guide</a>; the desktop client and its queue behaviour are covered at <a href="https://sq-quark.com/pc/">sq-quark.com/pc</a>; the full feature list is at <a href="https://sq-quark.com/">sq-quark.com</a>.</p>
+<h2>If you keep both</h2>
+<ul>
+<li>Never let the NAS be the only copy of anything. It is a convenience tier, not a backup.</li>
+<li>Give the cloud folders names that match the NAS shares, or you will spend Sunday afternoons searching.</li>
+<li>Test a restore once. A backup you have never restored from is a rumour.</li>
+</ul>
+<p class="small">More: <a href="./">the playback checklist</a> · <a href="slow-upload-hotel-wifi.html">why big uploads stall</a> · <a href="ai-recording-summary.html">summarising long recordings</a> · <a href="backup-photos-4k.html">first backup</a> · <a href="resume-position-test.html">the resume test</a> · <a href="dolby-vision-subtitles.html">HDR and dual subtitles</a> · <a href="zh-6tb-cloud-drive.html">中文版</a></p>
+</body>
+</html>
