@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6TB 不限速网盘怎么选：用「续播」而不是「容量」来判断</title>
+<meta name="description" content="夸克网盘 6TB 不限速、0.5-5 倍速播放、字幕与多端续播的实测清单；附桌面端安装与目录结构建议。">
+<link rel="canonical" href="https://sq-quark.com/">
+<style>body{font:17px/1.8 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:#16202b;max-width:760px;margin:0 auto;padding:32px 20px 64px}h1{font-size:28px;line-height:1.4;margin:0 0 10px}h2{font-size:20px;margin:34px 0 10px}img{width:100%;border-radius:10px;margin:18px 0}a{color:#0b62c4}.small{color:#5b6b7c;font-size:14px}table{width:100%;border-collapse:collapse;font-size:15px}td,th{border-bottom:1px solid #dfe7ef;padding:7px 4px;text-align:left}li{margin:6px 0}</style>
+</head>
+<body>
+<h1>6TB 不限速网盘怎么选：用「续播」而不是「容量」来判断</h1>
+<p class="small">实测笔记 · 2026 年 12 月 23 日 · <a href="./">返回英文索引</a></p>
+<img src="https://aka.doubaocdn.com/s/SB7TjSNSzT" alt="6TB 云盘容量与清单">
+<p>容量已经是便宜货。6TB 一档的月费不到两杯咖啡，40GB 的素材在光纤上过一夜就能传完。如果容量就是全部，所有网盘应该可以互换——但它们不能，因为文件进了云之后，你不再是「存档」，而是在「用」：在出租车里用手机看，在酒店用笔记本看，在短租房的电视上看。</p>
+<h2>三个真正决定体验的数字</h2>
+<table>
+<tr><th>指标</th><th>为什么它决定你会不会一直用</th></tr>
+<tr><td>上传下限</td><td>不是峰值，是晚上 11 点酒店 Wi-Fi 的速度。200GB 素材在 150KB/s 下永远传不完，4MB/s 一晚搞定，50MB/s 一顿饭的功夫。</td></tr>
+<tr><td>4K 起播时间</td><td>拖动到 1:12:40 应该像本地文件，而不是一次下载。</td></tr>
+<tr><td>多端续播位置</td><td>播 90 秒、暂停、手机打开同一文件、第二天再开笔记本。第三步和第一步对得上，才叫「库」。</td></tr>
+</table>
+<p>第三方测速里，夸克免费档大约 2–4MB/s，百度免费账号约 100–150KB/s，付费档接近 50MB/s。这个差距解释了大部分「网盘不好用」的抱怨——缺的从来不是空间，是吞吐。</p>
+<h2>我实际会跑的检查</h2>
+<ul>
+<li><strong>队列能不能熬过睡眠？</strong>挂 40GB 上传，合盖 20 分钟再打开；从头重传的话，它永远不会传完。</li>
+<li><strong>倍速是不是真能用？</strong>1.75 倍播十分钟，听有没有音画漂移；掉帧的倍速只是贴纸。</li>
+<li><strong>字幕跨设备还在吗？</strong>挂一个外部 <code>.srt</code>，换手机打开同一文件，中英双语应该是开关，不是灾难。</li>
+<li><strong>画质设置算不算数？</strong>锁定 4K，切到移动数据，看它是静默降级还是老实告诉你。</li>
+<li><strong>有没有第二份不在同一家公司的副本？</strong>同一家开两个账号，仍然是一份。</li>
+</ul>
+<h2>目录怎么分</h2>
+<ul>
+<li><code>/active</code>：本周在做的项目，本地一份 + 云端镜像。</li>
+<li><code>/masters</code>：成片，保留原画质，不再编辑。</li>
+<li><code>/archive</code>：一年以上，只留压缩预览。</li>
+<li><code>/shared</code>：别人能打开的那几个文件夹。</li>
+</ul>
+<p>首次上传前先排掉缓存、旧导出、重复下载目录和手机自动备份，200GB 通常能先瘦 30–40GB。</p>
+<h2>更多</h2>
+<p>完整清单与桌面端安装说明：<a href="https://sq-quark.com/">sq-quark.com</a>；电脑版：<a href="https://sq-quark.com/pc/">sq-quark.com/pc</a>；同步与备份指南：<a href="https://sq-quark.com/guide/">sq-quark.com/guide</a>。</p>
+<p class="small">相关英文笔记：<a href="backup-photos-4k.html">200GB 照片与 4K 素材首次备份</a>、<a href="resume-position-test.html">续播测试</a>。</p>
+</body>
+</html>
