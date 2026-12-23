@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Backing up 200 GB of photos and 4K clips: what to exclude first</title>
+<meta name="description" content="A folder-by-folder plan for the first cloud upload of a photo and video library: what to exclude, how to verify integrity, and which checks matter for 4K footage.">
+<link rel="canonical" href="https://sq-quark.com/guide/backup-photos">
+<style>body{font:17px/1.75 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#16202b;max-width:760px;margin:0 auto;padding:32px 20px 64px}h1{font-size:29px;line-height:1.3;margin:0 0 8px}h2{font-size:21px;margin:32px 0 10px}img{width:100%;border-radius:10px;margin:18px 0}a{color:#0b62c4}.small{color:#5b6b7c;font-size:14px}table{width:100%;border-collapse:collapse;font-size:15px}td,th{border-bottom:1px solid #dfe7ef;padding:6px 4px;text-align:left}</style>
+</head>
+<body>
+<h1>Backing up 200 GB of photos and 4K clips: what to exclude first</h1>
+<p class="small">Working notes · 23 December 2026 · <a href="./">back to the index</a></p>
+<img src="https://aka.doubaocdn.com/s/31rdcZjzIs" alt="Cloud drive photo library on a laptop">
+<p>The first upload decides whether a cloud backup becomes a habit or a project you abandon in week two. Two hundred gigabytes on a typical home uplink is a night of transfer, not an afternoon, so the goal is to move the smallest library that is still complete.</p>
+<h2>What to exclude</h2>
+<table>
+<tr><th>Folder type</th><th>Typical size</th><th>Why it goes</th></tr>
+<tr><td>Export caches, previews</td><td>5-20 GB</td><td>Regenerated on demand; no original data lost</td></tr>
+<tr><td>Duplicate download folders</td><td>10-40 GB</td><td>The same file already exists twice under two names</td></tr>
+<tr><td>Old video exports</td><td>20-60 GB</td><td>Rebuildable from the project file and the masters</td></tr>
+<tr><td>Phone auto-backup copies</td><td>5-30 GB</td><td>Already in the cloud from the phone itself</td></tr>
+</table>
+<p>On a 200 GB library this usually removes 30-40 GB before the first byte moves, and it removes the files most likely to fail mid-transfer.</p>
+<h2>What must not be compressed</h2>
+<p>RAW files, ProRes or HEVC masters, and audio recordings. A JPEG preview is not a negative. If the cloud viewer silently serves you a converted copy, the original still has to exist unmodified on the server - check by downloading one file and comparing its hash with the local one.</p>
+<h2>Verify, do not assume</h2>
+<ul>
+<li>Re-download three random folders and compare file sizes and modification times.</li>
+<li>Open one RAW file and one 4K clip straight from the cloud on a second device.</li>
+<li>Confirm the folder tree matches, including the nested date folders you rely on.</li>
+</ul>
+<h2>The playback question nobody asks</h2>
+<p>A photo library is also a video library. If the 4K clips next to the stills cannot be played at 0.5x-5x without frame drops, or subtitles for a recorded talk do not survive a device switch, the archive stays cold. My notes on that side of the problem are at <a href="https://sq-quark.com">sq-quark.com</a>, with the desktop build at <a href="https://sq-quark.com/pc/">sq-quark.com/pc</a> and the folder structure I use at <a href="https://sq-quark.com/guide/">sq-quark.com/guide</a>.</p>
+<p class="small">Related: <a href="resume-position-test.html">the resume-position test</a>.</p>
+</body>
+</html>

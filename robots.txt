@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sq-quark.github.io/cloud-drive-playback-notes/sitemap.xml
