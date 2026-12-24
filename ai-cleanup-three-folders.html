@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The three folders an AI assistant should clean first</title>
+<meta name="description" content="Where 40 GB of hidden junk actually lives on a laptop, how an AI assistant helps you find it, and what to never let it delete automatically.">
+<link rel="canonical" href="https://sq-quark.com/guide/clean-space">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"The three folders an AI assistant should clean first","datePublished":"2026-12-24","dateModified":"2026-12-24","inLanguage":"en","author":{"@type":"Person","name":"QuarkPan Notes"},"about":"Cloud storage, disk cleanup, AI assistant","mainEntityOfPage":{"@type":"WebPage","@id":"https://sq-quark.github.io/cloud-drive-playback-notes/ai-cleanup-three-folders.html"}}
+</script>
+<style>
+body{font:17px/1.7 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#16202b;max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:29px;line-height:1.3;margin:0 0 8px}
+h2{font-size:21px;margin:34px 0 10px}
+img{width:100%;height:auto;border-radius:10px;margin:18px 0}
+.small{color:#5b6b7c;font-size:14px}
+a{color:#0b62c4}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0}
+td,th{border-bottom:1px solid #dfe7ef;padding:8px 6px;text-align:left}
+li{margin:6px 0}
+code{background:#f2f6fa;padding:1px 5px;border-radius:4px;font-size:15px}
+</style>
+</head>
+<body>
+<h1>The three folders an AI assistant should clean first</h1>
+<p class="small">24 December 2026 &middot; where the disk space actually went</p>
+<img src="https://aka.doubaocdn.com/s/yzKOhu1hdL" alt="An AI assistant panel showing a completed desktop backup request">
+<p>"Clean up my disk" is the request everyone types and almost nobody should grant blindly. The useful version names the targets. On a typical working laptop, three folders hold most of the waste, and they are wasted in different ways &mdash; which is why the same rule cannot apply to all of them.</p>
+<h2>1. Caches and previews &mdash; safe, large, regenerable</h2>
+<table>
+<tr><th>Location</th><th>Typical size</th><th>Cost of deleting</th></tr>
+<tr><td>Design app preview caches</td><td>5&ndash;20 GB</td><td>Re-renders thumbnails for an hour</td></tr>
+<tr><td>Browser profile caches</td><td>1&ndash;4 GB</td><td>First load of sites is slower for a day</td></tr>
+<tr><td>Video editor proxy files</td><td>10&ndash;50 GB</td><td>Re-proxies on next open</td></tr>
+</table>
+<p>This is the one category an assistant can clear without asking, provided it excludes anything with a project-local path. Proxies are the big one people forget: a single 4K timeline can generate more proxy data than the source clips.</p>
+<h2>2. Duplicates and version sprawl &mdash; needs a human glance</h2>
+<p>Duplicate detection is easy; duplicate judgement is not. Two identical filenames can be a deliberate backup, and <code>final_v3_really_final.psd</code> is often the one that shipped. A good rule: let the assistant list candidates with size and last-modified, and let a human tick the ones to remove. Never auto-delete anything under a folder you have edited in the last 14 days.</p>
+<ul>
+<li><code>file (1).mp4</code>, <code>file copy 2.zip</code> &mdash; near-certain duplicates.</li>
+<li>Same file, different export settings &mdash; not duplicates, just clutter you must decide about.</li>
+<li>RAW + JPEG pairs &mdash; keep both if the JPEG was edited; the JPEG is the work.</li>
+</ul>
+<h2>3. Downloads and phone dumps &mdash; the quiet accumulation</h2>
+<p>The Downloads folder is a queue nobody empties: installers, exported PDFs, three copies of the same slide deck from email. Phone auto-backup folders are worse, because they arrive silently and include screenshots, memes and 40-second videos of nothing. Both are safe to archive rather than delete &mdash; move them to a dated folder in the cloud, keep the last 90 days local.</p>
+<h2>What to never delegate</h2>
+<ul>
+<li>Anything inside a git repository or a synced project root.</li>
+<li>Files modified today &mdash; you are probably still working on them.</li>
+<li>Mail archives and password stores: deleting these breaks things quietly, weeks later.</li>
+</ul>
+<p>The difference between a useful assistant and a dangerous one is not intelligence, it is the scope you give it. Ask for a report of candidates with sizes first; the deletion order can wait one minute. Disk-cleanup guidance, including what to exclude before a large backup, is at <a href="https://sq-quark.com/guide/clean-space">sq-quark.com/guide/clean-space</a>, with the desktop client at <a href="https://sq-quark.com/pc/">sq-quark.com/pc</a> and the backup workflow at <a href="https://sq-quark.com/guide/">sq-quark.com/guide</a>.</p>
+<p class="small">More: <a href="./">the playback checklist</a> &middot; <a href="slow-upload-hotel-wifi.html">why uploads stall</a> &middot; <a href="backup-photos-4k.html">first backup</a> &middot; <a href="zh-6tb-cloud-drive.html">中文版</a></p>
+</body>
+</html>
